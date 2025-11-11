@@ -1,2 +1,3 @@
 # Rajni-s-Project
-This is my first GitHub repositaory
+This is my first Git repositaory
+author-Rajni
